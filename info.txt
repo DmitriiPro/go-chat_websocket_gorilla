@@ -1,0 +1,4 @@
+
+миграция базы данных после того кака заполнил файлы sql
+
+migrate -path db/migrations -database "postgres://postgres:password@localhost:5433/go-chat?sslmode=disable" -verbose up
